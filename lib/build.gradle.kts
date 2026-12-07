@@ -1,6 +1,6 @@
 plugins {
     `java-library`
-    id("io.github.stellarsunset.java-conventions") version "0.0.12"
+    id("io.github.stellarsunset.java-conventions") version "0.0.13"
 }
 
 repositories {
